@@ -1,0 +1,201 @@
+/* =====================
+   GLOBAL RESET
+===================== */
+* {
+  box-sizing: border-box;
+}
+.hero {
+  height: 100vh;
+  background: linear-gradient(135deg, #abf304, #9090eb) !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #222 !important;
+  padding: 40px;
+}
+
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  background: linear-gradient(135deg, #d40fa3, #ffe7a0);
+  color: #333;
+}
+
+/* =====================
+   NAVBAR
+===================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #9fd9de;
+  z-index: 1000;
+  padding: 12px 20px;
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+.nav-menu a:hover {
+  color: #ff4081;
+}
+
+/* =====================
+   HERO
+===================== */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  gap: 40px;
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.profile-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 8px solid #8fc9ee;
+  box-shadow: 0 0 30px rgba(132, 234, 178, 0.7);
+}
+
+.hero-right {
+  flex: 1;
+}
+
+.hero-right h1 {
+  font-size: 46px;
+  color: #fadc83;
+}
+
+.hero-right h3 {
+  color: #aef39d;
+}
+
+.hero-right p {
+  max-width: 450px;
+}
+
+/* =====================
+   SECTIONS
+===================== */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.card {
+  background: rgb(108, 195, 167);
+  padding: 30px;
+  border-radius: 18px;
+  margin-bottom: 30px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  color: #d38fb9;
+}
+
+/* =====================
+   SKILLS GRID
+===================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 20px;
+}
+
+.grid div {
+  background: #efbe6a;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: bold;
+  color: #723b4e;
+}
+
+/* =====================
+   CONTACT
+===================== */
+#contact form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 2fr auto;
+  gap: 15px;
+}
+
+#contact input,
+#contact textarea {
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #b0ec81;
+}
+
+#contact button {
+  background: #b37694;
+  border: none;
+  color: rgb(168, 215, 244);
+  padding: 14px 24px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+  background: #070808;
+  color: rgb(225, 127, 204);
+  text-align: center;
+  padding: 20px;
+}
+
+/* =====================
+   MOBILE
+===================== */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .profile-img {
+    width: 260px;
+    height: 260px;
+  }
+
+  #contact form {
+    grid-template-columns: 1fr;
+  }
+}
